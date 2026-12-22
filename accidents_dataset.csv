@@ -1,0 +1,701 @@
+speed_limit,road_type,light_condition,weather,vehicles_involved,severity
+50,Rural,Daylight,Rain,6,Minor
+40,Intersection,Daylight,Clear,2,Minor
+100,Highway,Dark - Unlit,Fog,1,Serious
+50,Rural,Daylight,Snow,2,Serious
+30,Urban,Daylight,Rain,1,Minor
+120,Highway,Daylight,Rain,2,Minor
+80,Rural,Dark - Unlit,Rain,2,Serious
+60,Rural,Daylight,Snow,3,Serious
+40,Urban,Dark - Unlit,Clear,1,Minor
+40,Intersection,Dark - Lit,Clear,1,Minor
+40,Intersection,Dark - Unlit,Clear,1,Serious
+100,Highway,Dark - Unlit,Clear,4,Serious
+100,Rural,Dark - Unlit,Clear,3,Minor
+120,Highway,Dark - Unlit,Rain,1,Serious
+50,Intersection,Daylight,Clear,1,Minor
+30,Urban,Dark - Lit,Snow,2,Minor
+60,Intersection,Daylight,Clear,2,Minor
+50,Urban,Daylight,Clear,2,Serious
+80,Highway,Dark - Unlit,Clear,2,Minor
+80,Rural,Dark - Unlit,Clear,5,Serious
+50,Rural,Dark - Lit,Clear,2,Serious
+60,Intersection,Daylight,Clear,3,Serious
+120,Highway,Daylight,Clear,1,Serious
+100,Highway,Daylight,Clear,5,Minor
+100,Rural,Daylight,Clear,6,Serious
+40,Urban,Daylight,Clear,3,Minor
+40,Intersection,Daylight,Clear,2,Minor
+40,Urban,Daylight,Clear,2,Minor
+50,Urban,Dark - Lit,Clear,4,Minor
+60,Rural,Daylight,Clear,3,Minor
+80,Rural,Dark - Unlit,Clear,2,Minor
+100,Highway,Dark - Lit,Rain,2,Serious
+50,Urban,Daylight,Snow,2,Minor
+50,Intersection,Daylight,Snow,4,Serious
+40,Intersection,Daylight,Clear,3,Serious
+40,Urban,Dark - Unlit,Clear,3,Minor
+40,Urban,Daylight,Clear,3,Minor
+40,Intersection,Daylight,Rain,2,Minor
+60,Urban,Dark - Unlit,Rain,2,Serious
+80,Rural,Dark - Unlit,Fog,1,Serious
+40,Intersection,Daylight,Fog,3,Minor
+120,Highway,Daylight,Clear,2,Serious
+80,Rural,Daylight,Rain,2,Serious
+50,Urban,Daylight,Fog,2,Minor
+100,Highway,Daylight,Clear,2,Minor
+100,Highway,Daylight,Snow,2,Serious
+60,Intersection,Dark - Unlit,Clear,2,Minor
+50,Urban,Daylight,Snow,1,Minor
+80,Rural,Dark - Lit,Rain,3,Serious
+60,Urban,Daylight,Clear,2,Minor
+50,Urban,Dark - Lit,Rain,2,Minor
+30,Urban,Dark - Lit,Clear,2,Minor
+80,Rural,Dark - Unlit,Rain,4,Serious
+100,Rural,Dark - Unlit,Rain,2,Minor
+100,Rural,Daylight,Rain,3,Minor
+80,Rural,Daylight,Fog,5,Serious
+60,Intersection,Daylight,Clear,3,Minor
+50,Intersection,Daylight,Clear,2,Minor
+40,Urban,Dark - Unlit,Clear,3,Minor
+30,Urban,Daylight,Clear,2,Minor
+50,Rural,Dark - Lit,Clear,2,Minor
+50,Intersection,Daylight,Clear,2,Serious
+50,Intersection,Daylight,Clear,2,Minor
+80,Rural,Daylight,Clear,1,Minor
+100,Rural,Dark - Lit,Fog,2,Serious
+50,Intersection,Dark - Lit,Clear,1,Minor
+50,Intersection,Daylight,Fog,2,Serious
+50,Urban,Daylight,Clear,2,Minor
+60,Urban,Dark - Lit,Clear,5,Minor
+40,Intersection,Daylight,Clear,1,Minor
+40,Urban,Dark - Unlit,Clear,3,Minor
+30,Intersection,Daylight,Clear,2,Minor
+100,Highway,Daylight,Clear,1,Minor
+40,Urban,Daylight,Clear,2,Minor
+30,Urban,Daylight,Clear,1,Minor
+60,Urban,Daylight,Rain,2,Minor
+30,Urban,Daylight,Clear,2,Minor
+60,Rural,Dark - Unlit,Fog,2,Serious
+30,Intersection,Daylight,Clear,2,Minor
+80,Rural,Daylight,Snow,1,Minor
+80,Rural,Daylight,Rain,1,Minor
+80,Intersection,Daylight,Snow,1,Serious
+80,Highway,Dark - Lit,Fog,2,Serious
+30,Urban,Daylight,Clear,2,Minor
+30,Urban,Dark - Lit,Clear,2,Minor
+30,Urban,Daylight,Clear,2,Minor
+50,Rural,Dark - Unlit,Fog,1,Minor
+50,Intersection,Daylight,Rain,5,Minor
+40,Urban,Dark - Unlit,Clear,1,Minor
+80,Intersection,Daylight,Snow,1,Serious
+40,Urban,Daylight,Clear,1,Serious
+80,Rural,Dark - Unlit,Rain,6,Serious
+40,Intersection,Dark - Lit,Rain,2,Minor
+50,Intersection,Dark - Lit,Clear,2,Minor
+40,Urban,Daylight,Rain,6,Minor
+60,Rural,Dark - Lit,Fog,1,Minor
+40,Intersection,Dark - Unlit,Clear,6,Serious
+30,Urban,Dark - Lit,Clear,2,Minor
+30,Urban,Daylight,Clear,3,Minor
+100,Highway,Dark - Lit,Rain,2,Minor
+80,Highway,Dark - Lit,Clear,2,Serious
+80,Rural,Dark - Unlit,Snow,5,Serious
+40,Urban,Daylight,Fog,1,Minor
+80,Highway,Daylight,Clear,6,Minor
+100,Rural,Dark - Lit,Clear,2,Minor
+100,Rural,Daylight,Rain,3,Minor
+40,Intersection,Dark - Lit,Rain,6,Minor
+30,Urban,Daylight,Clear,1,Minor
+50,Urban,Daylight,Clear,5,Minor
+120,Highway,Dark - Lit,Clear,2,Serious
+30,Intersection,Daylight,Snow,3,Minor
+30,Urban,Daylight,Clear,1,Minor
+40,Urban,Dark - Lit,Fog,2,Serious
+30,Intersection,Dark - Lit,Clear,3,Minor
+40,Urban,Dark - Unlit,Snow,2,Minor
+100,Highway,Daylight,Clear,1,Minor
+80,Rural,Daylight,Clear,2,Serious
+60,Rural,Dark - Unlit,Snow,4,Minor
+60,Intersection,Daylight,Snow,1,Serious
+80,Rural,Daylight,Clear,3,Minor
+40,Intersection,Daylight,Clear,6,Minor
+100,Rural,Daylight,Clear,1,Serious
+40,Urban,Dark - Unlit,Clear,1,Serious
+50,Intersection,Dark - Lit,Clear,3,Serious
+30,Urban,Dark - Lit,Fog,1,Minor
+50,Intersection,Daylight,Clear,2,Minor
+30,Urban,Daylight,Rain,3,Minor
+50,Urban,Daylight,Clear,2,Minor
+30,Urban,Daylight,Clear,2,Minor
+40,Intersection,Daylight,Rain,3,Minor
+40,Urban,Daylight,Clear,2,Minor
+100,Highway,Daylight,Rain,2,Minor
+50,Intersection,Daylight,Clear,2,Minor
+40,Urban,Dark - Lit,Snow,4,Minor
+40,Intersection,Daylight,Rain,3,Minor
+40,Urban,Daylight,Fog,2,Minor
+100,Highway,Dark - Lit,Clear,2,Serious
+80,Intersection,Dark - Lit,Clear,1,Serious
+80,Rural,Dark - Lit,Clear,2,Minor
+40,Urban,Daylight,Clear,1,Minor
+60,Intersection,Dark - Unlit,Clear,6,Minor
+50,Intersection,Daylight,Clear,2,Minor
+100,Highway,Daylight,Clear,4,Minor
+50,Intersection,Daylight,Clear,1,Minor
+40,Intersection,Daylight,Clear,2,Minor
+50,Urban,Daylight,Clear,2,Minor
+50,Urban,Daylight,Clear,2,Minor
+60,Intersection,Dark - Lit,Rain,3,Minor
+40,Intersection,Daylight,Clear,5,Minor
+40,Urban,Daylight,Clear,4,Minor
+100,Highway,Daylight,Clear,1,Minor
+120,Highway,Daylight,Rain,3,Serious
+40,Urban,Daylight,Clear,1,Minor
+30,Intersection,Daylight,Rain,5,Minor
+30,Urban,Daylight,Snow,2,Serious
+100,Rural,Dark - Lit,Clear,2,Minor
+40,Urban,Dark - Unlit,Fog,1,Minor
+50,Rural,Daylight,Rain,1,Minor
+100,Rural,Dark - Lit,Clear,2,Minor
+50,Rural,Dark - Unlit,Clear,5,Serious
+50,Urban,Dark - Unlit,Rain,3,Minor
+120,Highway,Dark - Lit,Snow,6,Serious
+30,Urban,Dark - Unlit,Clear,1,Minor
+40,Urban,Dark - Unlit,Clear,2,Serious
+40,Intersection,Dark - Lit,Rain,2,Minor
+50,Intersection,Daylight,Clear,2,Serious
+100,Highway,Daylight,Rain,2,Minor
+100,Highway,Daylight,Clear,2,Serious
+60,Urban,Daylight,Rain,2,Minor
+100,Highway,Daylight,Fog,1,Serious
+30,Urban,Daylight,Rain,2,Minor
+50,Intersection,Daylight,Rain,3,Minor
+40,Urban,Daylight,Rain,1,Minor
+100,Highway,Dark - Unlit,Fog,5,Serious
+50,Urban,Daylight,Fog,2,Minor
+30,Urban,Daylight,Clear,4,Minor
+50,Intersection,Dark - Lit,Rain,3,Serious
+100,Highway,Dark - Unlit,Clear,3,Serious
+120,Highway,Dark - Unlit,Fog,3,Serious
+60,Rural,Dark - Unlit,Rain,4,Minor
+100,Highway,Dark - Unlit,Clear,2,Serious
+100,Highway,Daylight,Clear,2,Serious
+50,Intersection,Daylight,Clear,1,Minor
+30,Urban,Daylight,Rain,2,Minor
+80,Rural,Dark - Lit,Clear,1,Minor
+50,Rural,Dark - Unlit,Clear,2,Minor
+40,Intersection,Daylight,Fog,1,Minor
+30,Urban,Daylight,Rain,2,Minor
+50,Rural,Daylight,Clear,1,Serious
+60,Urban,Daylight,Clear,2,Minor
+100,Highway,Daylight,Snow,3,Serious
+30,Urban,Daylight,Rain,4,Minor
+30,Urban,Dark - Unlit,Rain,2,Minor
+100,Highway,Daylight,Clear,2,Minor
+30,Urban,Dark - Unlit,Clear,2,Minor
+30,Urban,Dark - Lit,Clear,2,Minor
+60,Intersection,Daylight,Rain,3,Minor
+80,Highway,Daylight,Clear,2,Serious
+50,Urban,Dark - Lit,Clear,6,Minor
+30,Urban,Daylight,Rain,1,Minor
+50,Rural,Dark - Unlit,Snow,4,Serious
+80,Highway,Daylight,Rain,2,Minor
+40,Intersection,Dark - Lit,Clear,2,Minor
+40,Urban,Dark - Lit,Clear,3,Serious
+40,Urban,Daylight,Clear,1,Serious
+50,Urban,Daylight,Clear,3,Minor
+30,Urban,Dark - Unlit,Clear,2,Minor
+80,Rural,Daylight,Clear,1,Serious
+50,Urban,Daylight,Rain,1,Minor
+50,Intersection,Daylight,Fog,3,Serious
+80,Rural,Daylight,Snow,2,Serious
+30,Intersection,Dark - Lit,Clear,4,Minor
+50,Urban,Dark - Lit,Clear,3,Minor
+120,Highway,Daylight,Clear,3,Serious
+50,Rural,Dark - Unlit,Clear,2,Minor
+80,Rural,Daylight,Clear,3,Serious
+30,Urban,Daylight,Clear,5,Minor
+50,Urban,Daylight,Rain,1,Minor
+100,Highway,Dark - Unlit,Clear,2,Minor
+80,Intersection,Daylight,Snow,2,Serious
+50,Urban,Daylight,Clear,2,Minor
+40,Intersection,Daylight,Clear,3,Minor
+100,Rural,Dark - Lit,Clear,2,Minor
+100,Highway,Daylight,Clear,2,Serious
+40,Urban,Daylight,Clear,2,Minor
+100,Highway,Dark - Lit,Snow,1,Serious
+60,Urban,Daylight,Clear,2,Serious
+30,Intersection,Daylight,Clear,4,Minor
+60,Rural,Daylight,Rain,2,Minor
+40,Urban,Daylight,Clear,2,Minor
+50,Urban,Daylight,Rain,3,Serious
+50,Intersection,Dark - Unlit,Clear,1,Minor
+120,Highway,Dark - Lit,Fog,2,Serious
+30,Intersection,Dark - Lit,Clear,2,Minor
+100,Highway,Dark - Unlit,Clear,6,Serious
+120,Highway,Daylight,Rain,3,Serious
+40,Intersection,Daylight,Fog,2,Minor
+50,Rural,Dark - Unlit,Clear,1,Minor
+60,Urban,Daylight,Rain,1,Minor
+40,Urban,Dark - Lit,Clear,3,Minor
+120,Highway,Dark - Lit,Clear,2,Minor
+100,Rural,Daylight,Clear,5,Serious
+50,Urban,Daylight,Rain,3,Serious
+50,Intersection,Daylight,Clear,2,Minor
+100,Rural,Daylight,Rain,3,Serious
+100,Highway,Daylight,Clear,6,Minor
+80,Rural,Daylight,Fog,2,Serious
+40,Intersection,Dark - Lit,Fog,3,Minor
+60,Intersection,Dark - Unlit,Clear,5,Serious
+40,Intersection,Dark - Lit,Clear,2,Minor
+100,Rural,Daylight,Clear,4,Serious
+120,Highway,Daylight,Fog,1,Serious
+50,Intersection,Daylight,Clear,3,Minor
+40,Urban,Daylight,Clear,3,Minor
+50,Urban,Dark - Unlit,Clear,2,Minor
+50,Rural,Daylight,Rain,2,Minor
+80,Highway,Daylight,Clear,2,Minor
+50,Urban,Dark - Unlit,Clear,1,Serious
+30,Urban,Daylight,Snow,2,Minor
+50,Intersection,Daylight,Clear,2,Serious
+40,Urban,Daylight,Fog,2,Minor
+120,Highway,Dark - Lit,Clear,2,Minor
+40,Urban,Dark - Lit,Clear,2,Minor
+30,Urban,Daylight,Fog,4,Serious
+100,Highway,Dark - Unlit,Rain,2,Minor
+30,Urban,Dark - Unlit,Rain,2,Minor
+40,Urban,Dark - Unlit,Clear,2,Minor
+30,Urban,Daylight,Clear,1,Minor
+30,Urban,Daylight,Clear,3,Minor
+50,Urban,Dark - Unlit,Clear,2,Serious
+50,Urban,Daylight,Clear,1,Minor
+50,Urban,Dark - Lit,Clear,6,Serious
+40,Urban,Dark - Lit,Clear,4,Minor
+50,Intersection,Daylight,Clear,3,Serious
+60,Rural,Dark - Lit,Clear,4,Minor
+50,Intersection,Dark - Unlit,Clear,4,Minor
+50,Urban,Dark - Lit,Fog,2,Minor
+50,Intersection,Daylight,Rain,2,Minor
+120,Highway,Dark - Unlit,Clear,2,Minor
+100,Highway,Daylight,Rain,2,Serious
+40,Urban,Dark - Lit,Fog,2,Minor
+30,Urban,Dark - Unlit,Clear,1,Minor
+30,Urban,Dark - Lit,Clear,3,Minor
+50,Urban,Daylight,Clear,3,Minor
+80,Intersection,Daylight,Clear,3,Minor
+40,Intersection,Daylight,Rain,2,Minor
+30,Urban,Daylight,Snow,2,Serious
+40,Intersection,Daylight,Clear,2,Minor
+50,Intersection,Dark - Lit,Rain,2,Minor
+40,Urban,Daylight,Clear,5,Minor
+80,Highway,Dark - Lit,Rain,4,Serious
+60,Urban,Dark - Unlit,Rain,5,Serious
+80,Highway,Daylight,Clear,4,Serious
+30,Urban,Dark - Lit,Clear,6,Serious
+120,Highway,Dark - Lit,Rain,2,Minor
+100,Highway,Daylight,Snow,1,Serious
+80,Highway,Daylight,Clear,1,Minor
+120,Highway,Dark - Lit,Clear,2,Minor
+80,Rural,Dark - Unlit,Clear,2,Minor
+60,Rural,Dark - Lit,Rain,1,Serious
+80,Rural,Dark - Unlit,Rain,5,Serious
+30,Urban,Dark - Unlit,Rain,1,Minor
+60,Intersection,Daylight,Rain,5,Serious
+30,Intersection,Dark - Lit,Fog,3,Serious
+120,Highway,Daylight,Fog,3,Serious
+40,Intersection,Dark - Unlit,Clear,3,Serious
+60,Intersection,Daylight,Rain,2,Serious
+80,Rural,Daylight,Clear,3,Serious
+60,Urban,Dark - Unlit,Clear,1,Minor
+40,Urban,Daylight,Snow,5,Minor
+50,Intersection,Dark - Lit,Rain,2,Minor
+80,Intersection,Daylight,Snow,2,Minor
+30,Urban,Dark - Unlit,Clear,3,Minor
+50,Intersection,Dark - Unlit,Clear,3,Minor
+50,Intersection,Daylight,Clear,2,Serious
+50,Urban,Dark - Lit,Clear,3,Minor
+40,Intersection,Daylight,Clear,1,Minor
+80,Rural,Dark - Lit,Clear,3,Minor
+50,Urban,Dark - Lit,Clear,2,Minor
+100,Highway,Dark - Unlit,Snow,2,Serious
+100,Highway,Daylight,Clear,1,Minor
+60,Intersection,Daylight,Clear,2,Minor
+40,Urban,Dark - Lit,Rain,2,Minor
+40,Intersection,Daylight,Clear,2,Minor
+80,Highway,Daylight,Fog,1,Serious
+80,Rural,Daylight,Rain,1,Minor
+120,Highway,Daylight,Clear,2,Serious
+50,Intersection,Dark - Unlit,Rain,1,Serious
+60,Rural,Daylight,Rain,3,Minor
+50,Urban,Daylight,Rain,5,Minor
+60,Rural,Dark - Unlit,Fog,2,Serious
+40,Urban,Daylight,Rain,4,Minor
+60,Rural,Dark - Lit,Rain,1,Minor
+100,Highway,Daylight,Clear,1,Minor
+30,Urban,Dark - Unlit,Rain,3,Minor
+80,Rural,Dark - Lit,Snow,3,Serious
+40,Urban,Dark - Unlit,Rain,4,Serious
+50,Rural,Daylight,Rain,1,Minor
+40,Urban,Daylight,Clear,3,Serious
+120,Highway,Dark - Lit,Rain,2,Minor
+50,Urban,Daylight,Snow,2,Serious
+100,Highway,Daylight,Clear,1,Minor
+100,Highway,Daylight,Clear,6,Minor
+40,Intersection,Dark - Unlit,Clear,1,Minor
+50,Rural,Dark - Lit,Clear,4,Serious
+60,Rural,Dark - Lit,Rain,3,Minor
+100,Highway,Dark - Lit,Clear,3,Minor
+50,Urban,Daylight,Clear,3,Minor
+50,Intersection,Daylight,Rain,4,Serious
+30,Urban,Daylight,Rain,1,Minor
+60,Rural,Dark - Lit,Rain,1,Serious
+40,Urban,Daylight,Rain,2,Minor
+50,Intersection,Dark - Unlit,Rain,2,Minor
+50,Intersection,Dark - Lit,Rain,1,Serious
+60,Intersection,Daylight,Rain,1,Minor
+40,Intersection,Daylight,Clear,2,Minor
+100,Rural,Daylight,Rain,1,Serious
+60,Rural,Dark - Unlit,Clear,1,Minor
+50,Intersection,Dark - Unlit,Clear,5,Serious
+40,Intersection,Dark - Unlit,Clear,2,Minor
+80,Highway,Daylight,Fog,6,Serious
+30,Urban,Daylight,Rain,6,Minor
+50,Urban,Daylight,Clear,1,Minor
+40,Urban,Daylight,Rain,3,Minor
+100,Rural,Daylight,Clear,2,Minor
+40,Intersection,Daylight,Rain,3,Serious
+50,Rural,Dark - Unlit,Fog,1,Minor
+80,Rural,Daylight,Rain,1,Minor
+50,Urban,Daylight,Rain,1,Minor
+120,Highway,Dark - Unlit,Clear,2,Minor
+80,Rural,Dark - Lit,Clear,6,Serious
+40,Urban,Dark - Lit,Fog,3,Minor
+40,Intersection,Dark - Lit,Rain,3,Minor
+40,Urban,Dark - Unlit,Clear,6,Minor
+50,Urban,Dark - Lit,Clear,3,Minor
+50,Urban,Daylight,Clear,1,Minor
+100,Highway,Dark - Lit,Clear,4,Serious
+30,Intersection,Daylight,Clear,2,Minor
+30,Intersection,Daylight,Clear,1,Minor
+60,Rural,Daylight,Snow,2,Serious
+50,Intersection,Daylight,Clear,5,Serious
+100,Highway,Dark - Lit,Clear,2,Minor
+100,Rural,Daylight,Clear,2,Minor
+50,Intersection,Daylight,Clear,1,Minor
+50,Intersection,Daylight,Fog,1,Minor
+120,Highway,Dark - Unlit,Clear,1,Serious
+100,Rural,Daylight,Rain,3,Serious
+120,Highway,Dark - Lit,Fog,4,Minor
+40,Urban,Dark - Unlit,Clear,1,Minor
+120,Highway,Daylight,Rain,2,Minor
+100,Rural,Dark - Lit,Snow,1,Minor
+50,Urban,Daylight,Clear,1,Minor
+30,Intersection,Daylight,Clear,2,Minor
+60,Rural,Dark - Lit,Snow,3,Serious
+60,Urban,Dark - Unlit,Fog,3,Serious
+40,Intersection,Daylight,Clear,2,Minor
+80,Highway,Daylight,Rain,2,Minor
+40,Urban,Daylight,Clear,1,Minor
+40,Intersection,Daylight,Fog,1,Minor
+50,Intersection,Dark - Lit,Clear,5,Minor
+40,Urban,Dark - Lit,Clear,3,Minor
+100,Highway,Dark - Lit,Rain,5,Serious
+60,Rural,Daylight,Snow,5,Serious
+30,Urban,Dark - Lit,Fog,3,Minor
+120,Highway,Dark - Lit,Clear,5,Serious
+100,Highway,Dark - Lit,Clear,2,Minor
+50,Urban,Daylight,Snow,1,Minor
+80,Highway,Daylight,Snow,1,Minor
+40,Urban,Daylight,Clear,1,Minor
+120,Highway,Daylight,Rain,1,Minor
+80,Rural,Daylight,Clear,2,Serious
+60,Rural,Daylight,Clear,3,Minor
+40,Urban,Dark - Lit,Clear,3,Minor
+100,Highway,Daylight,Clear,2,Serious
+30,Urban,Dark - Unlit,Clear,1,Minor
+50,Urban,Daylight,Fog,3,Minor
+40,Urban,Dark - Lit,Clear,2,Minor
+80,Rural,Daylight,Clear,1,Minor
+50,Urban,Daylight,Clear,2,Minor
+100,Highway,Dark - Lit,Clear,2,Serious
+80,Rural,Dark - Unlit,Clear,2,Minor
+30,Urban,Daylight,Rain,4,Serious
+60,Urban,Daylight,Clear,3,Minor
+30,Urban,Dark - Lit,Rain,3,Minor
+80,Rural,Dark - Lit,Snow,1,Serious
+120,Highway,Daylight,Clear,3,Serious
+30,Urban,Daylight,Snow,3,Minor
+100,Highway,Daylight,Fog,1,Serious
+50,Urban,Dark - Unlit,Fog,3,Serious
+100,Highway,Daylight,Rain,2,Serious
+100,Highway,Daylight,Rain,2,Serious
+100,Rural,Dark - Unlit,Rain,1,Minor
+80,Rural,Daylight,Rain,2,Minor
+100,Highway,Daylight,Clear,1,Minor
+60,Urban,Daylight,Snow,1,Minor
+30,Urban,Daylight,Rain,1,Minor
+40,Urban,Daylight,Rain,5,Minor
+60,Intersection,Daylight,Clear,2,Minor
+50,Rural,Dark - Lit,Clear,2,Minor
+50,Rural,Dark - Lit,Clear,2,Minor
+80,Highway,Daylight,Clear,4,Minor
+50,Urban,Daylight,Clear,2,Minor
+80,Rural,Daylight,Clear,5,Minor
+50,Urban,Dark - Unlit,Clear,2,Serious
+40,Urban,Daylight,Clear,1,Minor
+80,Rural,Dark - Lit,Clear,2,Serious
+120,Highway,Daylight,Snow,2,Minor
+60,Rural,Dark - Lit,Clear,3,Minor
+40,Urban,Daylight,Clear,4,Minor
+80,Rural,Dark - Lit,Clear,2,Serious
+50,Urban,Daylight,Clear,6,Minor
+120,Highway,Dark - Unlit,Clear,2,Serious
+80,Rural,Daylight,Rain,2,Minor
+50,Urban,Dark - Lit,Snow,2,Minor
+50,Urban,Dark - Unlit,Clear,1,Minor
+40,Urban,Dark - Unlit,Rain,3,Minor
+100,Highway,Daylight,Clear,1,Minor
+40,Intersection,Daylight,Clear,2,Minor
+100,Rural,Daylight,Clear,2,Serious
+80,Rural,Daylight,Clear,1,Minor
+50,Intersection,Dark - Lit,Rain,1,Minor
+30,Urban,Dark - Unlit,Rain,3,Serious
+100,Highway,Dark - Unlit,Rain,1,Serious
+60,Urban,Daylight,Clear,2,Serious
+30,Intersection,Dark - Lit,Rain,2,Serious
+60,Rural,Dark - Unlit,Clear,2,Minor
+60,Rural,Dark - Unlit,Clear,1,Minor
+120,Highway,Daylight,Clear,3,Serious
+50,Urban,Daylight,Rain,5,Minor
+40,Intersection,Dark - Unlit,Snow,1,Minor
+30,Intersection,Daylight,Clear,5,Minor
+40,Intersection,Daylight,Rain,2,Minor
+50,Urban,Dark - Unlit,Rain,3,Minor
+30,Urban,Dark - Unlit,Fog,3,Minor
+30,Urban,Dark - Unlit,Clear,3,Minor
+50,Urban,Dark - Lit,Rain,4,Minor
+50,Intersection,Daylight,Rain,2,Minor
+80,Rural,Daylight,Fog,2,Serious
+60,Rural,Daylight,Clear,2,Minor
+60,Intersection,Daylight,Snow,1,Minor
+40,Intersection,Daylight,Clear,3,Minor
+30,Urban,Dark - Lit,Fog,1,Minor
+50,Intersection,Daylight,Clear,2,Minor
+60,Urban,Dark - Lit,Clear,1,Minor
+40,Urban,Daylight,Clear,1,Minor
+50,Intersection,Daylight,Clear,3,Minor
+80,Intersection,Daylight,Clear,3,Minor
+50,Urban,Daylight,Clear,2,Minor
+50,Intersection,Dark - Unlit,Clear,1,Minor
+40,Intersection,Daylight,Clear,2,Minor
+80,Rural,Daylight,Rain,2,Serious
+80,Rural,Dark - Lit,Fog,3,Serious
+50,Rural,Daylight,Rain,2,Serious
+50,Urban,Daylight,Clear,2,Minor
+50,Rural,Daylight,Clear,2,Minor
+50,Intersection,Daylight,Snow,6,Serious
+40,Intersection,Dark - Lit,Clear,3,Minor
+60,Rural,Daylight,Clear,2,Minor
+80,Intersection,Daylight,Snow,2,Minor
+40,Intersection,Daylight,Snow,1,Minor
+100,Rural,Dark - Lit,Clear,5,Serious
+80,Highway,Daylight,Rain,2,Serious
+100,Highway,Dark - Unlit,Clear,2,Serious
+50,Intersection,Daylight,Rain,6,Minor
+30,Intersection,Dark - Lit,Clear,3,Minor
+80,Rural,Daylight,Clear,1,Serious
+40,Urban,Daylight,Rain,1,Minor
+100,Highway,Daylight,Clear,1,Minor
+40,Intersection,Dark - Lit,Rain,2,Minor
+40,Urban,Dark - Unlit,Clear,1,Minor
+50,Urban,Daylight,Fog,5,Serious
+120,Highway,Daylight,Fog,5,Serious
+40,Urban,Dark - Unlit,Clear,2,Minor
+40,Urban,Daylight,Rain,2,Minor
+50,Urban,Daylight,Clear,2,Minor
+60,Urban,Daylight,Clear,1,Minor
+40,Urban,Dark - Lit,Clear,3,Minor
+60,Rural,Dark - Lit,Fog,1,Minor
+30,Urban,Dark - Lit,Fog,1,Minor
+80,Highway,Dark - Unlit,Fog,2,Serious
+120,Highway,Daylight,Fog,1,Minor
+60,Intersection,Daylight,Snow,2,Minor
+40,Urban,Daylight,Clear,3,Minor
+100,Rural,Daylight,Snow,3,Serious
+40,Urban,Daylight,Rain,2,Minor
+50,Intersection,Daylight,Clear,4,Minor
+100,Highway,Daylight,Rain,2,Serious
+100,Highway,Dark - Lit,Clear,4,Serious
+80,Rural,Daylight,Clear,2,Minor
+30,Urban,Daylight,Clear,2,Minor
+80,Rural,Dark - Lit,Clear,5,Serious
+100,Rural,Dark - Lit,Clear,2,Serious
+40,Intersection,Dark - Lit,Fog,1,Minor
+50,Rural,Dark - Lit,Rain,2,Minor
+30,Urban,Dark - Lit,Clear,2,Minor
+50,Urban,Daylight,Clear,2,Minor
+60,Intersection,Daylight,Clear,2,Minor
+40,Urban,Dark - Lit,Clear,4,Minor
+60,Urban,Daylight,Fog,2,Minor
+80,Highway,Daylight,Clear,2,Minor
+100,Highway,Daylight,Rain,2,Minor
+60,Intersection,Daylight,Rain,4,Minor
+100,Highway,Daylight,Rain,1,Serious
+100,Highway,Daylight,Fog,1,Minor
+30,Urban,Dark - Unlit,Clear,2,Serious
+40,Intersection,Dark - Unlit,Fog,3,Minor
+50,Intersection,Daylight,Rain,3,Minor
+30,Urban,Dark - Unlit,Rain,2,Minor
+60,Rural,Daylight,Rain,3,Minor
+50,Intersection,Dark - Unlit,Fog,2,Minor
+50,Intersection,Dark - Unlit,Snow,1,Minor
+50,Urban,Daylight,Clear,1,Minor
+50,Urban,Dark - Lit,Fog,1,Minor
+80,Highway,Dark - Unlit,Rain,2,Serious
+40,Urban,Dark - Unlit,Clear,2,Minor
+30,Urban,Dark - Unlit,Snow,2,Minor
+30,Urban,Daylight,Clear,2,Minor
+40,Intersection,Daylight,Rain,2,Minor
+40,Intersection,Dark - Unlit,Clear,3,Serious
+60,Intersection,Dark - Lit,Clear,3,Minor
+40,Urban,Dark - Lit,Fog,2,Serious
+40,Urban,Daylight,Clear,2,Minor
+80,Highway,Daylight,Clear,2,Minor
+80,Rural,Daylight,Clear,2,Serious
+60,Rural,Dark - Lit,Clear,2,Minor
+80,Rural,Daylight,Fog,2,Minor
+60,Rural,Dark - Lit,Fog,3,Serious
+40,Urban,Dark - Unlit,Clear,3,Minor
+60,Intersection,Daylight,Rain,1,Minor
+60,Intersection,Daylight,Clear,2,Minor
+30,Urban,Daylight,Rain,4,Minor
+100,Highway,Dark - Unlit,Clear,1,Minor
+80,Intersection,Dark - Lit,Clear,4,Serious
+50,Rural,Daylight,Clear,1,Minor
+80,Highway,Daylight,Rain,2,Serious
+50,Intersection,Daylight,Clear,2,Minor
+120,Highway,Daylight,Clear,1,Minor
+50,Intersection,Dark - Unlit,Fog,5,Serious
+100,Highway,Dark - Lit,Rain,2,Serious
+40,Urban,Daylight,Clear,5,Minor
+50,Intersection,Dark - Unlit,Fog,2,Serious
+50,Intersection,Daylight,Fog,4,Serious
+60,Urban,Dark - Unlit,Clear,5,Serious
+50,Intersection,Daylight,Rain,2,Minor
+120,Highway,Dark - Lit,Clear,2,Minor
+60,Rural,Dark - Unlit,Rain,3,Serious
+50,Urban,Daylight,Clear,2,Minor
+40,Urban,Dark - Lit,Rain,5,Serious
+30,Urban,Dark - Unlit,Clear,2,Serious
+40,Urban,Daylight,Clear,2,Minor
+120,Highway,Daylight,Snow,1,Minor
+40,Intersection,Dark - Lit,Clear,3,Minor
+40,Urban,Daylight,Fog,6,Serious
+50,Intersection,Daylight,Snow,1,Minor
+50,Urban,Daylight,Fog,3,Minor
+50,Urban,Dark - Lit,Clear,5,Minor
+80,Rural,Daylight,Fog,1,Minor
+60,Rural,Daylight,Clear,1,Minor
+80,Highway,Dark - Unlit,Clear,3,Serious
+50,Rural,Daylight,Fog,3,Minor
+40,Intersection,Dark - Unlit,Rain,1,Minor
+100,Rural,Daylight,Clear,4,Serious
+120,Highway,Dark - Unlit,Clear,2,Serious
+60,Rural,Dark - Lit,Fog,4,Serious
+120,Highway,Daylight,Rain,4,Serious
+60,Rural,Dark - Unlit,Clear,4,Minor
+100,Highway,Daylight,Fog,2,Minor
+60,Urban,Daylight,Clear,2,Minor
+50,Rural,Daylight,Clear,2,Minor
+40,Intersection,Dark - Lit,Rain,1,Minor
+50,Intersection,Daylight,Snow,3,Minor
+60,Rural,Daylight,Clear,1,Minor
+100,Highway,Daylight,Clear,2,Serious
+100,Highway,Daylight,Clear,1,Minor
+60,Urban,Daylight,Fog,2,Minor
+60,Rural,Daylight,Clear,2,Minor
+80,Rural,Daylight,Clear,3,Minor
+60,Urban,Daylight,Snow,3,Serious
+60,Urban,Dark - Lit,Clear,1,Minor
+30,Urban,Daylight,Rain,4,Minor
+60,Rural,Dark - Lit,Clear,4,Minor
+40,Intersection,Daylight,Fog,2,Minor
+80,Highway,Daylight,Clear,3,Serious
+40,Intersection,Daylight,Clear,2,Serious
+100,Highway,Daylight,Clear,1,Serious
+60,Intersection,Daylight,Rain,2,Minor
+100,Rural,Dark - Lit,Rain,1,Minor
+30,Urban,Daylight,Clear,4,Minor
+60,Intersection,Daylight,Clear,5,Serious
+120,Highway,Dark - Lit,Fog,4,Serious
+120,Highway,Daylight,Clear,2,Serious
+80,Highway,Daylight,Clear,2,Minor
+40,Urban,Daylight,Rain,6,Serious
+40,Intersection,Daylight,Clear,2,Minor
+40,Urban,Daylight,Clear,1,Minor
+30,Urban,Dark - Lit,Clear,2,Minor
+100,Rural,Dark - Unlit,Clear,2,Serious
+50,Rural,Daylight,Clear,2,Minor
+50,Rural,Dark - Lit,Rain,1,Minor
+120,Highway,Dark - Lit,Rain,2,Serious
+50,Rural,Daylight,Clear,2,Serious
+100,Highway,Dark - Lit,Fog,1,Minor
+50,Urban,Dark - Lit,Clear,1,Minor
+50,Urban,Dark - Unlit,Rain,2,Minor
+80,Rural,Dark - Unlit,Clear,4,Serious
+120,Highway,Daylight,Rain,2,Serious
+40,Urban,Daylight,Clear,3,Minor
+30,Intersection,Daylight,Clear,3,Minor
+50,Rural,Daylight,Clear,2,Minor
+30,Urban,Daylight,Clear,4,Minor
+40,Intersection,Dark - Unlit,Clear,3,Minor
+80,Highway,Daylight,Rain,2,Serious
+100,Rural,Daylight,Fog,1,Serious
+40,Urban,Dark - Unlit,Clear,1,Minor
+120,Highway,Daylight,Fog,6,Serious
+30,Urban,Daylight,Rain,3,Minor
+120,Highway,Dark - Unlit,Fog,5,Serious
+50,Urban,Daylight,Rain,4,Minor
+50,Intersection,Daylight,Rain,1,Minor
+60,Intersection,Daylight,Clear,3,Minor
+40,Urban,Dark - Unlit,Rain,2,Minor
+80,Highway,Daylight,Snow,3,Serious
+50,Urban,Daylight,Clear,1,Minor
+40,Urban,Daylight,Clear,2,Minor
+40,Urban,Daylight,Clear,3,Minor
+80,Rural,Dark - Unlit,Snow,3,Serious
+80,Highway,Daylight,Clear,2,Serious
+120,Highway,Dark - Unlit,Rain,2,Serious
+40,Urban,Daylight,Fog,2,Minor
+30,Intersection,Daylight,Snow,6,Serious
+50,Urban,Dark - Unlit,Clear,2,Minor
+50,Intersection,Daylight,Rain,2,Minor
+80,Highway,Daylight,Fog,2,Serious
+100,Rural,Dark - Unlit,Clear,2,Minor
+30,Intersection,Daylight,Rain,2,Minor
+40,Intersection,Daylight,Clear,2,Minor
+100,Highway,Dark - Unlit,Rain,4,Serious
+80,Intersection,Daylight,Clear,4,Minor
+50,Urban,Daylight,Clear,5,Minor
+40,Intersection,Daylight,Clear,2,Minor
+30,Urban,Daylight,Clear,2,Minor
+60,Urban,Daylight,Clear,3,Minor
+30,Urban,Dark - Lit,Rain,4,Minor
+40,Intersection,Daylight,Clear,2,Minor
+80,Rural,Dark - Lit,Clear,3,Minor
+50,Urban,Daylight,Rain,3,Minor
+40,Intersection,Daylight,Rain,3,Minor
+120,Highway,Daylight,Clear,3,Serious
+100,Rural,Dark - Lit,Snow,2,Serious
+50,Intersection,Daylight,Clear,2,Minor
+30,Urban,Daylight,Fog,2,Minor
+100,Highway,Dark - Unlit,Clear,1,Minor
+40,Urban,Daylight,Rain,4,Minor
+50,Urban,Daylight,Snow,2,Serious
+100,Highway,Dark - Unlit,Fog,1,Serious
+60,Intersection,Daylight,Rain,4,Serious
+50,Rural,Daylight,Rain,3,Serious
+80,Intersection,Daylight,Clear,3,Minor
+80,Rural,Daylight,Rain,2,Serious
+30,Urban,Daylight,Rain,4,Minor
